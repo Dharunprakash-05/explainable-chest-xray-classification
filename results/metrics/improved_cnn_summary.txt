@@ -1,0 +1,13 @@
+Improved CNN evaluation
+Best epoch: 12
+Validation accuracy: 0.802139
+
+    Class  Precision   Recall       F1  Support
+   Normal   0.941667 0.918699 0.930041      246
+Bacterial   0.810870 0.832589 0.821586      448
+    Viral   0.642553 0.626556 0.634454      241
+
+Confusion matrix:
+[[226   4  16]
+ [  7 373  68]
+ [  7  83 151]]

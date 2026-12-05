@@ -1,0 +1,75 @@
+ResNet18 Viral threshold experiment
+Same saved checkpoint and validation split for all thresholds.
+Exploratory analysis, not an independent final evaluation.
+
+Viral threshold: 0.10
+Rows = actual [Normal, Bacterial, Viral]; columns = predicted [Normal, Bacterial, Viral]
+[[235   1  10]
+ [  5 298 145]
+ [  7  36 198]]
+
+Viral threshold: 0.15
+Rows = actual [Normal, Bacterial, Viral]; columns = predicted [Normal, Bacterial, Viral]
+[[236   1   9]
+ [  5 319 124]
+ [  8  44 189]]
+
+Viral threshold: 0.20
+Rows = actual [Normal, Bacterial, Viral]; columns = predicted [Normal, Bacterial, Viral]
+[[238   1   7]
+ [  5 329 114]
+ [  8  50 183]]
+
+Viral threshold: 0.25
+Rows = actual [Normal, Bacterial, Viral]; columns = predicted [Normal, Bacterial, Viral]
+[[239   1   6]
+ [  5 347  96]
+ [ 10  53 178]]
+
+Viral threshold: 0.30
+Rows = actual [Normal, Bacterial, Viral]; columns = predicted [Normal, Bacterial, Viral]
+[[239   1   6]
+ [  5 358  85]
+ [ 12  60 169]]
+
+Viral threshold: 0.35
+Rows = actual [Normal, Bacterial, Viral]; columns = predicted [Normal, Bacterial, Viral]
+[[239   1   6]
+ [  5 369  74]
+ [ 13  65 163]]
+
+Viral threshold: 0.40
+Rows = actual [Normal, Bacterial, Viral]; columns = predicted [Normal, Bacterial, Viral]
+[[239   1   6]
+ [  5 377  66]
+ [ 17  68 156]]
+
+Viral threshold: 0.45
+Rows = actual [Normal, Bacterial, Viral]; columns = predicted [Normal, Bacterial, Viral]
+[[240   1   5]
+ [  5 381  62]
+ [ 17  77 147]]
+
+Viral threshold: 0.50
+Rows = actual [Normal, Bacterial, Viral]; columns = predicted [Normal, Bacterial, Viral]
+[[240   1   5]
+ [  5 385  58]
+ [ 17  85 139]]
+
+Viral threshold: 0.55
+Rows = actual [Normal, Bacterial, Viral]; columns = predicted [Normal, Bacterial, Viral]
+[[240   2   4]
+ [  5 389  54]
+ [ 17  89 135]]
+
+Viral threshold: 0.60
+Rows = actual [Normal, Bacterial, Viral]; columns = predicted [Normal, Bacterial, Viral]
+[[241   2   3]
+ [  5 394  49]
+ [ 20  95 126]]
+
+Viral threshold: 0.65
+Rows = actual [Normal, Bacterial, Viral]; columns = predicted [Normal, Bacterial, Viral]
+[[241   2   3]
+ [  5 399  44]
+ [ 20 101 120]]

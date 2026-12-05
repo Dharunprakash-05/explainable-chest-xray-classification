@@ -1,0 +1,19 @@
+ResNet18 transfer learning results
+Best epoch by validation macro F1: 11
+Validation accuracy: 0.819251
+Macro F1: 0.806678
+
+              precision    recall  f1-score   support
+
+      Normal       0.92      0.97      0.94       246
+   Bacterial       0.82      0.86      0.84       448
+       Viral       0.69      0.59      0.64       241
+
+    accuracy                           0.82       935
+   macro avg       0.81      0.81      0.81       935
+weighted avg       0.81      0.82      0.81       935
+
+Confusion matrix:
+[[239   1   6]
+ [  5 384  59]
+ [ 17  81 143]]

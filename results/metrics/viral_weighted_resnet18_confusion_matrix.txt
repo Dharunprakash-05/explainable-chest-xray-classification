@@ -1,0 +1,5 @@
+Rows = actual; columns = predicted
+Class order: Normal, Bacterial, Viral
+[[237   3   6]
+ [  5 369  74]
+ [ 13  64 164]]

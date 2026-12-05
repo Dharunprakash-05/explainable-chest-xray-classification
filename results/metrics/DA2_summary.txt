@@ -1,0 +1,36 @@
+
+DA-2 BASELINE CNN RESULTS
+
+Dataset:
+Chest X-ray images with three classes:
+0 = Normal
+1 = Bacterial Pneumonia
+2 = Viral Pneumonia
+
+Total usable images: 4672
+Training images: 3737
+Validation images: 935
+
+Model:
+Simple Convolutional Neural Network
+
+Image size:
+128 x 128
+
+Epochs:
+8
+
+Batch size:
+32
+
+Learning rate:
+0.001
+
+Validation Results:
+Accuracy  = 0.8075
+Precision = 0.8013
+Recall    = 0.8075
+F1 Score  = 0.7986
+
+Best validation accuracy:
+0.8075

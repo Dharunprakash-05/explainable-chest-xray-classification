@@ -1,0 +1,20 @@
+Viral-weighted ResNet18 experiment
+Viral weight multiplier: 1.5
+Best epoch by validation macro F1: 11
+Validation accuracy: 0.823529
+Macro F1: 0.819079
+
+              precision    recall  f1-score   support
+
+      Normal       0.93      0.96      0.95       246
+   Bacterial       0.85      0.82      0.83       448
+       Viral       0.67      0.68      0.68       241
+
+    accuracy                           0.82       935
+   macro avg       0.82      0.82      0.82       935
+weighted avg       0.82      0.82      0.82       935
+
+Confusion matrix:
+[[237   3   6]
+ [  5 369  74]
+ [ 13  64 164]]
